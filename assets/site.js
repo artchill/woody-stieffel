@@ -24,12 +24,16 @@ const CONFIG = {
   // Footer year
   document.querySelectorAll('[data-year]').forEach(el => el.textContent = new Date().getFullYear());
 
-  // Mobile menu
+  // Header turns solid after scrolling; mobile menu
+  const header = document.getElementById('site-header');
+  const onScroll = () => header && header.classList.toggle('scrolled', window.scrollY > 40);
+  onScroll(); window.addEventListener('scroll', onScroll, { passive: true });
   const btn = document.getElementById('menu-btn'), menu = document.getElementById('mobile-menu');
   if (btn && menu) {
     btn.addEventListener('click', () => {
       const open = menu.hidden;            // currently closed -> opening
       menu.hidden = !open;
+      header.classList.toggle('open', open);
       btn.setAttribute('aria-expanded', String(open));
       btn.textContent = open ? 'Close' : 'Menu';
     });

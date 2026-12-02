@@ -1,17 +1,13 @@
-/** Palette drawn from the book covers. Rebuild:
+/** Palette: midnight ink, sunrise gold, azalea, paper/sand. Rebuild:
  *  npx tailwindcss@3 -i ./src/input.css -o ./assets/tailwind.css --minify */
 module.exports = {
   content: ['./*.html', './assets/site.js'],
   theme: { extend: {
     colors: {
-      paper:'#F1F0EA',            // thin Bible-paper
-      ink:{DEFAULT:'#1A2036',soft:'#3B4260'},   // Revelation title ink
-      leaf:{DEFAULT:'#22352A',deep:'#17251C'},  // camellia and azalea foliage
-      copper:{DEFAULT:'#A8703A',light:'#D4A94A'}, // cross borders and gilt edges
-      azalea:{DEFAULT:'#C42B5E',deep:'#9B1F49'},
-      blush:'#F2C9D3'
+      ink:{DEFAULT:'#0B1330',2:'#1B2548'}, gold:{DEFAULT:'#F2B544',deep:'#D99A21'},
+      azalea:{DEFAULT:'#D93A67',deep:'#B02450'}, paper:'#FAF8F5', sand:'#F0EBE2', mist:'#E4ECF6'
     },
-    fontFamily:{ display:['"Libre Caslon Display"','Georgia','serif'], body:['Literata','Georgia','serif'] }
+    fontFamily:{ display:['"Bricolage Grotesque"','system-ui','sans-serif'], body:['Figtree','system-ui','sans-serif'] }
   }},
   plugins: []
 };

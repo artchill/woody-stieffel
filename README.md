@@ -9,6 +9,9 @@ Footer credit: Developed by [Olympus Story House](https://olympusstoryhouse.com/
 - `assets/img/` covers, seals, author portrait, garden crops
 - `tailwind.config.js`, `src/input.css` Tailwind source (only needed if you change utility classes: `npm i && npm run build:css`)
 
+## Photography
+Hero, church, sunrise and Bible photos are hot-linked from the Unsplash CDN (free under the Unsplash License, no attribution required). Sources: Daniele Franchi (sun rays), Johannes Plenio (sailboat sunrise), Tim Wildsmith (open Bible), Peter Herrmann (church interior). To self-host, download the four images into `assets/img/` and change the `src` URLs in the `.ph` image tags. If a photo fails to load, the section falls back to the dark navy background.
+
 ## Contact form
 Messages are emailed to **paul.finch@olympusstoryhouse.com** through FormSubmit (set in `CONFIG` at the top of `assets/site.js`).
 First time only: open the live site, send one test message, then click the activation link FormSubmit emails to that address.

@@ -7,47 +7,56 @@
 <meta name="description" content="Send a message to author Woody Stieffel about his books, a speaking request, or a note of encouragement.">
 <meta property="og:title" content="Contact | Woody Stieffel"><meta property="og:description" content="Send a message to author Woody Stieffel about his books, a speaking request, or a note of encouragement."><meta property="og:type" content="website">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Libre+Caslon+Display&family=Literata:ital,opsz,wght@0,7..72,400..700;1,7..72,400..600&display=swap" rel="stylesheet">
+<link rel="preconnect" href="https://images.unsplash.com" crossorigin>
+<link rel="icon" href="favicon.ico" sizes="any">
+<link rel="icon" type="image/png" sizes="32x32" href="assets/favicon-32.png">
+<link rel="icon" type="image/png" sizes="16x16" href="assets/favicon-16.png">
+<link rel="apple-touch-icon" href="assets/apple-touch-icon.png">
+<meta name="theme-color" content="#0B1330">
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,400..800&family=Figtree:ital,wght@0,400..700;1,400..500&display=swap" rel="stylesheet">
 <!-- Tailwind CSS compiled from tailwind.config.js (npx tailwindcss@3 -i ./src/input.css -o ./assets/tailwind.css --minify) -->
 <link rel="stylesheet" href="assets/tailwind.css">
 <link rel="stylesheet" href="assets/styles.css">
 </head>
 <body>
 <a href="#main" class="skip">Skip to content</a>
-<header class="site-header">
+<header class="site-header" id="site-header">
   <div class="wrap bar">
     <a href="index.html" class="wordmark" aria-label="Woody Stieffel, home">Woody Stieffel</a>
     <nav class="nav" aria-label="Main"><a href="index.html">Home</a><a href="author.html">Author</a><a href="books.html">Books</a><a href="reviews.html">Book Reviews</a><a href="contact.html" aria-current="page">Contact</a></nav>
+    <a class="btn btn-gold nav-cta" href="books.html">Browse books</a>
     <button id="menu-btn" class="menu-btn" aria-expanded="false" aria-controls="mobile-menu">Menu</button>
   </div>
   <nav id="mobile-menu" class="mobile-menu" hidden aria-label="Mobile"><a href="index.html">Home</a><a href="author.html">Author</a><a href="books.html">Books</a><a href="reviews.html">Book Reviews</a><a href="contact.html" aria-current="page">Contact</a></nav>
 </header>
 <main id="main">
-<div class="strip" aria-hidden="true"><img src="assets/img/garden-camellia.jpg" alt="" loading="eager"><img src="assets/img/garden-rose.jpg" alt="" loading="eager"><img src="assets/img/garden-azalea.jpg" alt="" loading="eager"><img src="assets/img/garden-cherry.jpg" alt="" loading="eager"></div>
-<section class="wrap title-page"><h1>Contact</h1><p class="intro">Questions about a book, a speaking request, or a note for Woody. Send it here.</p></section>
+<section class="phero"><div class="ph "><img src="https://images.unsplash.com/photo-1594796582987-da761e04a2f6?auto=format&fit=crop&w=1800&q=75" alt="" fetchpriority="high" onerror="this.remove()"></div><div class="wrap phero-in"><h1>Contact</h1><p>Questions about a book, a speaking request, or a note for Woody. Send it here.</p></div></section>
 <section class="wrap contact">
   <div class="contact-side">
-    <figure class="frame"><img src="assets/img/garden-camellia.jpg" alt="" width="400" height="300"></figure>
+    <h2>Write to Woody</h2>
     <p>Messages go straight to Woody’s inbox. He reads each one.</p>
+    <p class="muted">Bay St. Louis, Mississippi</p>
   </div>
   <div class="contact-main">
     <!--
       CONTACT FORM: delivered by FormSubmit to the email in CONFIG.recipient (assets/site.js).
       First live submission sends an activation email to that address. Click the link once.
     -->
-    <form id="contact-form" novalidate>
+    <form id="contact-form" class="formcard" novalidate>
       <input type="checkbox" name="botcheck" tabindex="-1" autocomplete="off" style="display:none">
-      <div class="f"><label for="name">Name</label><input id="name" name="name" type="text" autocomplete="name" required><p class="err" data-err="name"></p></div>
-      <div class="f"><label for="email">Email</label><input id="email" name="email" type="email" autocomplete="email" required><p class="err" data-err="email"></p></div>
+      <div class="f-row">
+        <div class="f"><label for="name">Name</label><input id="name" name="name" type="text" autocomplete="name" required><p class="err" data-err="name"></p></div>
+        <div class="f"><label for="email">Email</label><input id="email" name="email" type="email" autocomplete="email" required><p class="err" data-err="email"></p></div>
+      </div>
       <div class="f"><label for="subject">Subject</label><input id="subject" name="subject" type="text" required><p class="err" data-err="subject"></p></div>
       <div class="f"><label for="message">Message</label><textarea id="message" name="message" rows="6" required></textarea><p class="err" data-err="message"></p></div>
       <p id="form-status" role="status" aria-live="polite" class="status" hidden></p>
-      <button type="submit" id="submit-btn" class="btn"><span id="submit-label">Send message</span></button>
+      <button type="submit" id="submit-btn" class="btn btn-azalea"><span id="submit-label">Send message</span></button>
     </form>
-    <div id="success-panel" class="success" hidden>
+    <div id="success-panel" class="formcard success" hidden>
       <h2>Message sent</h2>
       <p>Thank you for writing. Woody will reply as soon as he can.</p>
-      <button type="button" id="send-another" class="btn btn-line">Write another message</button>
+      <button type="button" id="send-another" class="btn btn-ghost">Write another message</button>
     </div>
   </div>
 </section>

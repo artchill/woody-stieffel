@@ -7,79 +7,109 @@
 <meta name="description" content="Woody Stieffel is a pastor and Bible teacher and the author of Health and Wealth: God’s Will or Not?, Men of the Bible: and What Made Them Great, Bible Messages and Revelation.">
 <meta property="og:title" content="Woody Stieffel | Pastor, Bible Teacher and Author"><meta property="og:description" content="Woody Stieffel is a pastor and Bible teacher and the author of Health and Wealth: God’s Will or Not?, Men of the Bible: and What Made Them Great, Bible Messages and Revelation."><meta property="og:type" content="website">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Libre+Caslon+Display&family=Literata:ital,opsz,wght@0,7..72,400..700;1,7..72,400..600&display=swap" rel="stylesheet">
+<link rel="preconnect" href="https://images.unsplash.com" crossorigin>
+<link rel="icon" href="favicon.ico" sizes="any">
+<link rel="icon" type="image/png" sizes="32x32" href="assets/favicon-32.png">
+<link rel="icon" type="image/png" sizes="16x16" href="assets/favicon-16.png">
+<link rel="apple-touch-icon" href="assets/apple-touch-icon.png">
+<meta name="theme-color" content="#0B1330">
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,400..800&family=Figtree:ital,wght@0,400..700;1,400..500&display=swap" rel="stylesheet">
 <!-- Tailwind CSS compiled from tailwind.config.js (npx tailwindcss@3 -i ./src/input.css -o ./assets/tailwind.css --minify) -->
 <link rel="stylesheet" href="assets/tailwind.css">
 <link rel="stylesheet" href="assets/styles.css">
 </head>
 <body>
 <a href="#main" class="skip">Skip to content</a>
-<header class="site-header">
+<header class="site-header" id="site-header">
   <div class="wrap bar">
     <a href="index.html" class="wordmark" aria-label="Woody Stieffel, home">Woody Stieffel</a>
     <nav class="nav" aria-label="Main"><a href="index.html" aria-current="page">Home</a><a href="author.html">Author</a><a href="books.html">Books</a><a href="reviews.html">Book Reviews</a><a href="contact.html">Contact</a></nav>
+    <a class="btn btn-gold nav-cta" href="books.html">Browse books</a>
     <button id="menu-btn" class="menu-btn" aria-expanded="false" aria-controls="mobile-menu">Menu</button>
   </div>
   <nav id="mobile-menu" class="mobile-menu" hidden aria-label="Mobile"><a href="index.html" aria-current="page">Home</a><a href="author.html">Author</a><a href="books.html">Books</a><a href="reviews.html">Book Reviews</a><a href="contact.html">Contact</a></nav>
 </header>
 <main id="main">
 
-<section class="cover" aria-labelledby="hero-h">
-  <img class="q q1" src="assets/img/garden-azalea.jpg" alt="">
-  <img class="q q2" src="assets/img/garden-rose.jpg" alt="">
-  <img class="q q3" src="assets/img/garden-buckeye.jpg" alt="">
-  <img class="q q4" src="assets/img/garden-cherry.jpg" alt="">
-  <div class="cross-h" aria-hidden="true"></div><div class="cross-v" aria-hidden="true"></div>
-  <div class="panel">
-    <div class="panel-text">
-      <h1 id="hero-h">What does the Bible actually say?</h1>
-      <p>Woody Stieffel is a pastor, former Navy officer and lifelong Bible teacher. His books set popular teachings next to the text of Scripture, so you can judge them for yourself.</p>
-      <div class="btn-stack">
-        <a href="https://www.amazon.com/Health-Wealth-Gods-Will-Not-ebook/dp/B0DKZQDQ1F?ref_=ast_author_dp_rw&dib=eyJ2IjoiMSJ9.mfKXBBUU9M-j79PNpFcJPt9ZA4KNelQ0-Q_hbTgbJIBTi7TAtU_hNt8O0H6CPlcXNZN5A2L91mHyP7aWdkSKpA.FJeXRTzVcOTrQ-pmLELdBNU1OcofSL65zXB59QH61Cs&dib_tag=AUTHOR#" target="_blank" rel="noopener noreferrer" class="btn ">Buy Health and Wealth on Amazon</a>
-        <a href="https://www.amazon.com/Men-Bible-What-Made-Great-ebook/dp/B0DZTZPCCC?ref_=ast_author_dp_rw&dib=eyJ2IjoiMSJ9.mfKXBBUU9M-j79PNpFcJPt9ZA4KNelQ0-Q_hbTgbJIBTi7TAtU_hNt8O0H6CPlcXNZN5A2L91mHyP7aWdkSKpA.FJeXRTzVcOTrQ-pmLELdBNU1OcofSL65zXB59QH61Cs&dib_tag=AUTHOR#" target="_blank" rel="noopener noreferrer" class="btn btn-line">Buy Men of the Bible on Amazon</a>
+<section class="hero">
+  <div class="ph "><img src="https://images.unsplash.com/photo-1594796582987-da761e04a2f6?auto=format&fit=crop&w=2000&q=75" alt="" fetchpriority="high" onerror="this.remove()"></div>
+  <div class="wrap hero-in">
+    <div class="hero-text">
+      <h1>What does the Bible actually say?</h1>
+      <p class="lead">Woody Stieffel is a pastor, former Navy officer and lifelong Bible teacher. His books set popular teachings next to the text of Scripture, so you can judge them for yourself.</p>
+      <div class="btn-row">
+        <a href="https://www.amazon.com/Health-Wealth-Gods-Will-Not-ebook/dp/B0DKZQDQ1F?ref_=ast_author_dp_rw&dib=eyJ2IjoiMSJ9.mfKXBBUU9M-j79PNpFcJPt9ZA4KNelQ0-Q_hbTgbJIBTi7TAtU_hNt8O0H6CPlcXNZN5A2L91mHyP7aWdkSKpA.FJeXRTzVcOTrQ-pmLELdBNU1OcofSL65zXB59QH61Cs&dib_tag=AUTHOR#" target="_blank" rel="noopener noreferrer" class="btn btn-gold">Buy Health and Wealth</a>
+        <a href="https://www.amazon.com/Men-Bible-What-Made-Great-ebook/dp/B0DZTZPCCC?ref_=ast_author_dp_rw&dib=eyJ2IjoiMSJ9.mfKXBBUU9M-j79PNpFcJPt9ZA4KNelQ0-Q_hbTgbJIBTi7TAtU_hNt8O0H6CPlcXNZN5A2L91mHyP7aWdkSKpA.FJeXRTzVcOTrQ-pmLELdBNU1OcofSL65zXB59QH61Cs&dib_tag=AUTHOR#" target="_blank" rel="noopener noreferrer" class="btn btn-ghost-light">Buy Men of the Bible</a>
       </div>
     </div>
-    <div class="panel-books">
-      <a href="books.html#health-and-wealth"><img src="assets/img/cover-health-and-wealth.jpg" alt="Health and Wealth: God’s Will or Not? by Woody Stieffel" width="1000" height="1500"></a>
-      <a href="books.html#men-of-the-bible"><img src="assets/img/cover-men-of-the-bible.jpg" alt="Men of the Bible: and What Made Them Great by Woody Stieffel" width="1000" height="1500"></a>
+    <div class="hero-books" aria-label="Featured books">
+      <a href="books.html#health-and-wealth" class="hb hb1"><img src="assets/img/cover-health-and-wealth.jpg" alt="Health and Wealth: God’s Will or Not? by Woody Stieffel" width="1000" height="1500"></a>
+      <a href="books.html#men-of-the-bible" class="hb hb2"><img src="assets/img/cover-men-of-the-bible.jpg" alt="Men of the Bible: and What Made Them Great by Woody Stieffel" width="1000" height="1500"></a>
     </div>
+  </div>
+  <div class="wrap trust-wrap">
+    <a class="trust" href="reviews.html">
+      <span class="trust-item"><img src="assets/img/seal-pbr-notable-book.png" alt="Pacific Book Review Notable Book seal" width="542" height="351"><span><b>Notable Book</b>Pacific Book Review</span></span>
+      <span class="trust-item"><img src="assets/img/seal-usrb-recommended.png" alt="US Review of Books Recommended seal" width="496" height="330"><span><b>Recommended</b>US Review of Books</span></span>
+      <span class="trust-link">Read the reviews</span>
+    </a>
+  </div>
+</section>
+
+<section class="block wrap">
+  <div class="sec-head"><h2>Four books, one standard: the Bible</h2><a class="textlink" href="books.html">See all books</a></div>
+  <div class="bento">
+    <article class="tile t-hw">
+      <div class="tile-text">
+        <h3>Health and Wealth: God’s Will or Not?</h3>
+        <p>Does God want you healthy and rich? Woody tests the Health and Wealth “gospel” against Scripture, one question at a time.</p>
+        <div class="btn-row"><a href="https://www.amazon.com/Health-Wealth-Gods-Will-Not-ebook/dp/B0DKZQDQ1F?ref_=ast_author_dp_rw&dib=eyJ2IjoiMSJ9.mfKXBBUU9M-j79PNpFcJPt9ZA4KNelQ0-Q_hbTgbJIBTi7TAtU_hNt8O0H6CPlcXNZN5A2L91mHyP7aWdkSKpA.FJeXRTzVcOTrQ-pmLELdBNU1OcofSL65zXB59QH61Cs&dib_tag=AUTHOR#" target="_blank" rel="noopener noreferrer" class="btn btn-gold">Buy on Amazon</a><a class="btn btn-ghost-light" href="books.html#health-and-wealth">Read more</a></div>
+      </div>
+      <img class="tile-cover" src="assets/img/cover-health-and-wealth.jpg" alt="Cover of Health and Wealth" loading="lazy" width="1000" height="1500">
+    </article>
+    <article class="tile t-men">
+      <img class="tile-cover" src="assets/img/cover-men-of-the-bible.jpg" alt="Cover of Men of the Bible" loading="lazy" width="1000" height="1500">
+      <div class="tile-text">
+        <h3>Men of the Bible: and What Made Them Great</h3>
+        <p>The character, faith and choices that set men of Scripture apart.</p>
+        <div class="btn-row"><a href="https://www.amazon.com/Men-Bible-What-Made-Great-ebook/dp/B0DZTZPCCC?ref_=ast_author_dp_rw&dib=eyJ2IjoiMSJ9.mfKXBBUU9M-j79PNpFcJPt9ZA4KNelQ0-Q_hbTgbJIBTi7TAtU_hNt8O0H6CPlcXNZN5A2L91mHyP7aWdkSKpA.FJeXRTzVcOTrQ-pmLELdBNU1OcofSL65zXB59QH61Cs&dib_tag=AUTHOR#" target="_blank" rel="noopener noreferrer" class="btn btn-azalea">Buy on Amazon</a></div>
+      </div>
+    </article>
+    <article class="tile t-bm">
+      <img class="tile-cover" src="assets/img/cover-bible-messages.jpg" alt="Cover of Bible Messages" loading="lazy" width="1000" height="1500">
+      <div class="tile-text"><h3>Bible Messages</h3><p>Messages from God’s Word in Woody’s plain, engaging style.</p><div class="btn-row"><a href="https://www.amazon.com/Bible-Messages-Woody-Stieffel-ebook/dp/B0HH4RMR4R?ref_=ast_author_dp_rw&th=1&psc=1&dib=eyJ2IjoiMSJ9.mfKXBBUU9M-j79PNpFcJPt9ZA4KNelQ0-Q_hbTgbJIBTi7TAtU_hNt8O0H6CPlcXNZN5A2L91mHyP7aWdkSKpA.FJeXRTzVcOTrQ-pmLELdBNU1OcofSL65zXB59QH61Cs&dib_tag=AUTHOR#" target="_blank" rel="noopener noreferrer" class="btn btn-azalea">Buy on Amazon</a></div></div>
+    </article>
+    <article class="tile t-rev">
+      <img class="tile-cover" src="assets/img/cover-revelation.jpg" alt="Cover of Revelation" loading="lazy" width="1050" height="1500">
+      <div class="tile-text"><h3>Revelation</h3><p>Featuring the Deadly Return of Christ.</p><div class="btn-row"><a href="https://www.amazon.com/Revelation-Featuring-Deadly-Return-Christ-ebook/dp/B0HBZFJMXZ?ref_=ast_author_dp_rw&th=1&psc=1&dib=eyJ2IjoiMSJ9.mfKXBBUU9M-j79PNpFcJPt9ZA4KNelQ0-Q_hbTgbJIBTi7TAtU_hNt8O0H6CPlcXNZN5A2L91mHyP7aWdkSKpA.FJeXRTzVcOTrQ-pmLELdBNU1OcofSL65zXB59QH61Cs&dib_tag=AUTHOR#" target="_blank" rel="noopener noreferrer" class="btn btn-gold">Buy on Amazon</a></div></div>
+    </article>
+  </div>
+</section>
+
+<section class="split">
+  <div class="split-media"><div class="ph "><img src="https://images.unsplash.com/photo-1645459540767-c219f2814215?auto=format&fit=crop&w=1400&q=75" alt="" loading="lazy" onerror="this.remove()"></div></div>
+  <div class="split-text">
+    <h2>Equipping believers with biblical truth</h2>
+    <p>After decades in ministry, Woody saw a pattern that worried him: many American Christians don’t know what the Bible says, and that leaves them open to false teaching.</p>
+    <p>He has read the Bible through 29 times and has preached and taught from it for over 30 years. His books are written the way he teaches, in plain language, one question at a time.</p>
+    <p class="after"><a class="btn btn-ink" href="author.html">Meet Woody</a><a class="textlink" href="reviews.html">What reviewers say</a></p>
   </div>
 </section>
 
 <section class="dedication" aria-label="Dedication">
+  <div class="ph "><img src="https://images.unsplash.com/photo-1497562424514-9bf21ad16ffe?auto=format&fit=crop&w=2000&q=75" alt="" loading="lazy" onerror="this.remove()"></div>
   <div class="wrap-s">
-    <svg class="cross" viewBox="0 0 24 40" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M12 2v36M4 13h16"/><path d="M10 2v36M2 13h20" opacity=".0"/></svg>
+    <svg class="cross" viewBox="0 0 24 40" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M12 2v36M4 13h16"/></svg>
     <p>Dedicated to Erez, Maya, Ethan, Leni Mae and Milan who inspired the book.</p>
   </div>
 </section>
 
-<section class="wrap block two-col">
-  <h2>Equipping believers with biblical truth</h2>
-  <div class="prose">
-    <p>After decades in ministry, Woody saw a pattern that worried him: many American Christians don’t know what the Bible says, and that leaves them open to false teaching.</p>
-    <p>He has read the Bible through 29 times and has preached and taught from it for over 30 years. His books are written the way he teaches, in plain language, one question at a time.</p>
-    <p><a class="textlink" href="author.html">Read Woody’s story</a></p>
-  </div>
-</section>
-
-<section class="wrap block ledger-teaser">
-  <h2>What reviewers say</h2>
-  <div class="seals">
-    <div class="seal-item"><img src="assets/img/seal-pbr-notable-book.png" alt="Pacific Book Review Notable Book seal" width="542" height="351"><p>Pacific Book Review named <em>Health and Wealth</em> a Notable Book.</p></div>
-    <div class="seal-item"><img src="assets/img/seal-usrb-recommended.png" alt="US Review of Books Recommended seal" width="496" height="330"><p>US Review of Books recommends both <em>Health and Wealth</em> and <em>Men of the Bible</em>.</p></div>
-  </div>
-  <p class="after"><a class="btn btn-line" href="reviews.html">Read the reviews</a></p>
-</section>
-
-<section class="shelf-sec">
-  <div class="wrap">
-    <div class="shelf-head"><h2>All four books</h2><a class="textlink" href="books.html">See descriptions and buy links</a></div>
-    <ul class="shelf">
-      <li><a href="books.html#health-and-wealth"><img src="assets/img/cover-health-and-wealth.jpg" alt="" loading="lazy"><span>Health and Wealth: God’s Will or Not?</span></a></li>
-      <li><a href="books.html#men-of-the-bible"><img src="assets/img/cover-men-of-the-bible.jpg" alt="" loading="lazy"><span>Men of the Bible: and What Made Them Great</span></a></li>
-      <li><a href="books.html#bible-messages"><img src="assets/img/cover-bible-messages.jpg" alt="" loading="lazy"><span>Bible Messages</span></a></li>
-      <li><a href="books.html#revelation"><img src="assets/img/cover-revelation.jpg" alt="" loading="lazy"><span>Revelation: Featuring the Deadly Return of Christ</span></a></li>
-    </ul>
+<section class="cta">
+  <div class="ph "><img src="https://images.unsplash.com/photo-1589117571640-d45e0f57b9e1?auto=format&fit=crop&w=1800&q=75" alt="" loading="lazy" onerror="this.remove()"></div>
+  <div class="wrap cta-in">
+    <h2>Open the Book, then open his.</h2>
+    <p>Both featured titles are on Amazon Kindle.</p>
+    <div class="btn-row"><a href="https://www.amazon.com/Health-Wealth-Gods-Will-Not-ebook/dp/B0DKZQDQ1F?ref_=ast_author_dp_rw&dib=eyJ2IjoiMSJ9.mfKXBBUU9M-j79PNpFcJPt9ZA4KNelQ0-Q_hbTgbJIBTi7TAtU_hNt8O0H6CPlcXNZN5A2L91mHyP7aWdkSKpA.FJeXRTzVcOTrQ-pmLELdBNU1OcofSL65zXB59QH61Cs&dib_tag=AUTHOR#" target="_blank" rel="noopener noreferrer" class="btn btn-gold">Buy Health and Wealth</a><a href="https://www.amazon.com/Men-Bible-What-Made-Great-ebook/dp/B0DZTZPCCC?ref_=ast_author_dp_rw&dib=eyJ2IjoiMSJ9.mfKXBBUU9M-j79PNpFcJPt9ZA4KNelQ0-Q_hbTgbJIBTi7TAtU_hNt8O0H6CPlcXNZN5A2L91mHyP7aWdkSKpA.FJeXRTzVcOTrQ-pmLELdBNU1OcofSL65zXB59QH61Cs&dib_tag=AUTHOR#" target="_blank" rel="noopener noreferrer" class="btn btn-ghost-light">Buy Men of the Bible</a></div>
   </div>
 </section>
 </main>
