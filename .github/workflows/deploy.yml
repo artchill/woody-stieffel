@@ -1,0 +1,35 @@
+# Deploys the site to SiteGround whenever you push to main.
+# Setup: GitHub repo > Settings > Secrets and variables > Actions > New repository secret
+#   FTP_SERVER    SiteGround FTP hostname (Site Tools > Devops > FTP Accounts)
+#   FTP_USERNAME  the FTP account username
+#   FTP_PASSWORD  the FTP account password
+#   FTP_DIR       optional, remote folder (default /public_html/). Example: /woodystieffel.com/public_html/
+name: Deploy to SiteGround
+on:
+  push:
+    branches: [main]
+  workflow_dispatch:
+jobs:
+  deploy:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Upload via FTPS
+        uses: SamKirkland/FTP-Deploy-Action@v4.3.5
+        with:
+          server: ${{ secrets.FTP_SERVER }}
+          username: ${{ secrets.FTP_USERNAME }}
+          password: ${{ secrets.FTP_PASSWORD }}
+          protocol: ftps
+          port: 21
+          server-dir: ${{ secrets.FTP_DIR || '/public_html/' }}
+          exclude: |
+            **/.git*
+            **/.git*/**
+            .github/**
+            node_modules/**
+            src/**
+            package.json
+            package-lock.json
+            tailwind.config.js
+            README.md
